@@ -3,6 +3,7 @@ Here you'll learn how to set your environment, create your table, and insert dat
 
 ## Summary
 * [Setting your environment](#setting-your-environment)
+* [Adjusting your HOTMapper Settings](#adjusting-your-hotmapper-settings)
 
 ## Setting your environment
 In this section we'll look at how to get MonetDB working with hotmapper.
@@ -37,7 +38,7 @@ $ source env/bin/activate
 $ pip -r requirements.txt
 ~~~
 
-## Adjusting your settings
+## Adjusting your HOTMapper Settings
 Now that you have a working monetdb database it's needed to verify the HOTMapper settings to be sure it'll work with it.
 
 First, using your favourite editor, open the file settings.py contained inside your HOTMapper folder.
