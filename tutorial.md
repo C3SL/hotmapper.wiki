@@ -1,4 +1,4 @@
-# Welcome to the HOTMapper Tutorial
+# Welcome to the HOTMapper Tutorial #WIP
 Here you'll learn how to set your environment, create your table, and insert data into it.
 
 ## Summary
