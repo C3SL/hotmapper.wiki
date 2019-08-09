@@ -95,7 +95,6 @@ be changed after table creation.
 * Rot. Padrão -- The name of the column that contains the data in the csv to be mapped. The HOTMapper will try to get
 this collumn when there isn't any specified for a year.
 * Novo Rótulo -- A description of this column.
-* Coluna temporária -- 
 * Nome Banco -- The name of the column in the database.
 * Tipo de Dado -- Type of the column in the database.
 * \*~YEAR -- A temporal identifier to help insertion of data from various years, which can have a different mapping
