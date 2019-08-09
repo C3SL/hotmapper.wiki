@@ -2,10 +2,10 @@
 Here you'll learn how to set your environment, create your table, and insert data into it.
 
 ## Summary
-* [1. Setting your environment](#1.-setting-your-environment)
-* [2. Adjusting your HOTMapper Settings](#2.-adjusting-your-hotmapper-settings)
-* [3. Creating your table definition](#3.-creating-your-table-definition)
-* [4. Creating your mapping protocol](#4.-creating-your-mapping-protocol)
+* [1. Setting your environment](#1-setting-your-environment)
+* [2. Adjusting your HOTMapper Settings](#2-adjusting-your-hotmapper-settings)
+* [3. Creating your table definition](#3-creating-your-table-definition)
+* [4. Creating your mapping protocol](#4-creating-your-mapping-protocol)
 
 ## 1. Setting your environment
 In this section we'll look at how to get MonetDB working with hotmapper.
