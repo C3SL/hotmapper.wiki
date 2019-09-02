@@ -6,6 +6,10 @@ Here you'll learn how to set your environment, create your table, and insert dat
 * [2. Adjusting your HOTMapper Settings](#2-adjusting-your-hotmapper-settings)
 * [3. Creating your table definition](#3-creating-your-table-definition)
 * [4. Creating your mapping protocol](#4-creating-your-mapping-protocol)
+* [5. Creating the table in the database](#5-creating-the-table-in-the-database)
+* [6. Inserting the data into the table](#6-inserting-the-data-into-the-table)
+* [7. Creating, removing, renaming columns](#7-creating-removing-renaming-columns)
+* [8. Updating the table data](#8-updating-the-table-data)
 
 ## 1. Setting your environment
 In this section we'll look at how to get MonetDB working with hotmapper.
@@ -77,9 +81,9 @@ Let's create a json for a table_test:
 * Let's fill the json with the information of table_test:
 ~~~json
 {
-  "pairing_description": "Table with data from INEP used to learn the HOTMapper tool.",
-  "data_source": "Open data from INEP",
-  "pk": ["ano_censo", "cod_local_oferta", "cod_curso"],
+  "pairing_description": "Table with the graduation rates, which represent a percentage of students expected to graduate, used to learn the HOTMapper Tool",
+  "data_source": "Open data made by Sustainable Development Solutions Network",
+  "pk": ["cod_country", "year", "gender", "isced"],
   "foreign_keys": []
 }
 ~~~
@@ -92,8 +96,6 @@ from the csv and the database. This file is stored inside the mapping_protocols 
 This csv must contain the following columns:
 * Var. Lab -- An unique identifier for the column, this represents a specific column for the HOTMapper and shouldn't 
 be changed after table creation.
-* Rot. Padrão -- The name of the column that contains the data in the csv to be mapped. The HOTMapper will try to get
-this collumn when there isn't any specified for a year.
 * Novo Rótulo -- A description of this column.
 * Nome Banco -- The name of the column in the database.
 * Tipo de Dado -- Type of the column in the database.
@@ -101,3 +103,82 @@ this collumn when there isn't any specified for a year.
 from the standard one. It has the name of the column in the data csv.
 
 Let's create a mapping protocol for the table_test:
+
+* First create a file named table_test.csv inside the mapping_protocols folder.
+* Now, in the row number 1, create the following headers for the columns A-G: Var.Lab, Novo Rótulo, Nome Banco, 
+Tipo de Dado, 2016.
+    * If you have any doubt, inside your mapping_protocols folder should have a file named empty_map_protocol.csv 
+    which you can use as a model.
+
+For this example, we'll insert data with the graduation rates as percentage of students expected to graduate, the file
+is EAD_GRAD_RATES_2016.csv which is inside the folder: hotmapper/open_data/.
+
+    Data taken from the Organisation for Economic Co-operation and Development. (https://stats.oecd.org/Index.aspx?datasetcode=EAG_GRAD_ENTR_RATES#) accessed in 2019-08-26  
+
+Let's create the columns.
+
+* First, let's fill the protocol for the cod_country.
+* In Var.Lab we'll use as an unique identifier: CODECOUNTRY
+* Novo Rótulo: Code of the country
+* Nome Banco: cod_country
+* Tipo de Dado: VARCHAR(3)
+* 2016: COUNTRY
+* Now let's follow a similiar formula for the columns: Country, Year, Value, ISC11_LEVEL_CAT, SEX. You should have
+a protocol similar with the one bellow.
+![hmp1](uploads/c2c7eee2748e3f64bda569e379bf5c57/hmp1.png)
+* Now, lets create a column called sex_id where we'll store a TINYINT representing the sex. 1 = Female, 2 = Male.
+    * For that we'll use a case. For the hotmapper recognize that we wanna make an derivative we must start the mapping
+column (2016) if a "~" (without quotes).
+    * So, in the 2016 column for sex_id the protocol will be: ~CASE WHEN ("SEX" = 'F') THEN 0 ELSE 1 END
+    ![hmp2](uploads/b7a4d36d4ed6b7e757a835f56b4423c7/hmp2.png)
+    
+## 5. Creating the table in the database
+
+To create the table in your database we'll execute the hotmapper command 'create'. In the following way:
+~~~bash
+$ ./manage.py create <table_name>
+~~~
+So, for the table test: 
+~~~bash
+$ ./manage.py create table_test
+~~~
+
+## 6. Inserting the data into the table
+
+To insert the csv data into the table, we'll use the hotmapper command 'insert' in the following way:
+~~~bash
+$ ./manage.py insert <file_location> <table_name> <year> --sep=<optional, csv separator>
+~~~
+For the table test:
+~~~bash
+$ ./manage.py insert ~/hotmapper/open_data/EAG_GRAD_RATES_2016.csv table_test 2016 --sep="|"
+~~~
+
+## 7. Creating, removing, renaming columns
+
+* To create a new column, first add it to the protocol the same way as the others.
+* To remove a column, first delete it from the protocol.
+* To rename a column, change the "Nome Banco" (name of the column) in the protocol.
+
+After that, execute the hotmapper command 'remap' in the following way:
+~~~bash
+$ ./manage.py remap <table_name>
+~~~
+For the table test:
+~~~bash
+$ ./manage.py create table_test
+~~~
+
+Now you'll have to update the data in the table
+
+## 8. Updating the table data
+
+If your data csv suffered any modifications or you changed the table by adding, removing or renaming a column, you'll
+have to update the data of the table. You'll can do that using the hotmapper command 'update_from_file' in a similar way
+to the insert command:
+~~~bash
+$ ./manage.py update_from_file <file_location> <table_name> <year> --sep=<optional, csv separator>
+~~~
+~~~bash
+$ ./manage.py update_from_file ~/hotmapper/open_data/EAG_GRAD_RATES_2016.csv table_test 2016 --sep="|"
+~~~
