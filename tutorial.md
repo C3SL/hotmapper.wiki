@@ -60,7 +60,7 @@ should already be correct and the folders already exist.
     TABLE_DEFINITIONS_FOLDER = 'table_definitions'
 
 ## 3. Creating your table definition
-The HOTMapper tool uses 2 files to create a table, a json inside the table_definitions folder and a csv present on the
+The HOTMapper tool uses two files to create a table, a json inside the table_definitions folder and a csv present on the
 mapping_protocols folder. Both should have as name of the file: "table name + extension". Ex: table_test.json, 
 table_test.csv.
 
@@ -99,7 +99,7 @@ be changed after table creation.
 * Novo Rótulo -- A description of this column.
 * Nome Banco -- The name of the column in the database.
 * Tipo de Dado -- Type of the column in the database.
-* \*~YEAR -- A temporal identifier to help insertion of data from various years, which can have a different mapping
+* \*[YEAR] - Eg.: 2010, 2011, ... -- A temporal identifier to help insertion of data from various years, which can have a different mapping
 from the standard one. It has the name of the column in the data csv.
 
 Let's create a mapping protocol for the table_test:
