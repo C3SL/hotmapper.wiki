@@ -41,7 +41,7 @@ Inside the hotmapper folder execute the following commands:
 ~~~Bash
 $ python3 -m venv env
 $ source env/bin/activate
-$ pip -r requirements.txt
+$ pip install -r requirements.txt
 ~~~
 
 ## 2. Adjusting your HOTMapper Settings
@@ -69,7 +69,7 @@ table and it's description.
 
 Let's create a json for a table_test:
 * Go to the table_definitions folder and create a file named table_test.json.
-* Open the file with your favourite editor and create the base object as show bellow.
+* Open the file with your favourite editor and create the base object as shown bellow.
 ~~~json
 {
   "pairing_description": "A string with the description of what this table stores.",
