@@ -35,7 +35,12 @@ $ monetdb release hotmapper-demo
 #### Getting HOTMapper dependencies
 Let's create a new virtual environment and install the requirements.
 
-Be sure that you have installed pip3, virtualenv and python 3.5+.
+Be sure that you have installed pip3 and python 3.5+.
+
+Install python3-venv, if you don't have it, using the command bellow.
+~~~Bash
+$ sudo apt-get install python3-venv
+~~~
 
 Inside the hotmapper folder execute the following commands:
 ~~~Bash
