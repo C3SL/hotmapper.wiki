@@ -21,8 +21,8 @@ You can get your MonetDB installation following [their instructions](https://www
 
 Be sure to create and start your farm, if you didn't already, using:
 ~~~Bash
-$ monetdbd create my-dbfarm
-$ monetdbd start my-dbfarm
+$ monetdbd create /path/to/my-dbfarm
+$ monetdbd start /path/to/my-dbfarm
 ~~~
 If you didn't set a systemctl command for your farm remember to start it every time you reboot your OS.
 
