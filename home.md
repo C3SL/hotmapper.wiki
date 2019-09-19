@@ -6,3 +6,4 @@ Currently this tool only support linux and MonetDB but we're looking into expand
 
 ## Index
 * [Tutorial](../tutorial)
+* [Settings](../settings)
