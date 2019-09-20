@@ -1,6 +1,15 @@
 # HOTMapper Settings
 
-This page contains information about the HOTMapper Settings.
+This page contains information about HOTMapper Settings.
+
+## Summary
+* [Login credentials in database (monetdb)](#login-credentials-in-database-monetdb)
+* [Name of the database to connect to](#name-of-the-database-to-connect-to)
+* [Backup folder and file name](#backup-folder-and-file-name)
+* [Source table definitions](#source-table-definitions)
+* [Show SQL queries sent to database](#show-sql-queries-sent-to-database)
+* [Logging level and format of the message](#logging-level-and-format-of-the-message)
+* [Mapping protocol columns](#mapping-protocol-columns)
 
 In the settings.py file, present on the HOTMapper main folder, you'll encounter the following options:
 
