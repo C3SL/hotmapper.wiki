@@ -7,3 +7,4 @@ Currently this tool only support linux and MonetDB but we're looking into expand
 ## Index
 * [Tutorial](../Tutorial)
 * [Settings](../Settings)
+* [Table Definitions](../Table-Definitions)
