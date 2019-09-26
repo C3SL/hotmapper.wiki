@@ -31,7 +31,7 @@ The table_definitions JSON has four attributes in the following format:
   * Foreign keys of the table, can have zero or more.
   
 The hotmapper comes with an example of table definitions in the folder hotmapper/table_definitions, named 
-example_table_definition.json shown bellow.
+example_table_definition.json and shown bellow.
 
 ~~~json
 {
