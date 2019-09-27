@@ -8,3 +8,4 @@ Currently this tool only support linux and MonetDB but we're looking into expand
 * [Tutorial](../Tutorial)
 * [Settings](../Settings)
 * [Table Definitions](../Table-Definitions)
+* [Mapping Protocols](../Mapping-Protocols)
