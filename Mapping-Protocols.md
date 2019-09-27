@@ -32,7 +32,7 @@ change.
 #### Tipo de Dado
 Type of the column in the database. Can't be changed by HOTMapper after table creation.
 
-##### \*[YEAR] - Eg.: 2010, 2011, ... 
+#### \*[YEAR] - Eg.: 2010, 2011, ... 
 Here's the column where the connection between the database and the column csv or other tables is done.
 
 The name of this column is a temporal identifier, since the mapping can vary from an year to another, you can make
