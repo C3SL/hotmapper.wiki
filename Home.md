@@ -6,6 +6,7 @@ Currently this tool only support linux and MonetDB but we're looking into expand
 
 ## Index
 * [Tutorial](../Tutorial)
+* [Installing HOTMapper and dependencies](../Installing)
 * [Settings](../Settings)
 * [Table Definitions](../Table-Definitions)
 * [Mapping Protocols](../Mapping-Protocols)
