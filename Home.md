@@ -10,3 +10,4 @@ Currently this tool only support linux and MonetDB but we're looking into expand
 * [Settings](../Settings)
 * [Table Definitions](../Table-Definitions)
 * [Mapping Protocols](../Mapping-Protocols)
+* [Commands](../Commands)
