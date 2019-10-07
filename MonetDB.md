@@ -9,4 +9,6 @@ series of tests to decide which database to use, with the prerequisite that it n
 ended between PostgreSQL and MonetDB. MonetDB ended being chosen after some test queries measuring the execution time
 between databases were MonetDB performed better.
 
+
+
 We pretend to expand HOTMapper support to other databases with PostgreSQL being the next.
