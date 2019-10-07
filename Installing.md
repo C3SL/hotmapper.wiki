@@ -1,5 +1,7 @@
 # Installing HOTMapper and dependencies
 
+Updated with v1.0.
+
 In this section we'll look at how to get MonetDB working with hotmapper.
 #### Important: 
     The MonetDB Apr2019 (11.33.3) version should be avoided, because it has a bug when inserting into a table with multiple constraints. It's already fixed in their nightly build so you should be fine using any superior version or the August2018 one.
