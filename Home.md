@@ -4,7 +4,7 @@ Here you can find details on how to use the HOTMapper to get data from files csv
 
 Currently this tool only support linux and MonetDB but we're looking into expanding it soon.
 
-If you wanna know [why we choose MonetDB click here](../MonetDB)
+If you wanna know why we choose MonetDB click [here](../MonetDB)
 
 ## Index
 * [Tutorial](../Tutorial)
