@@ -1,5 +1,7 @@
 # Table Definitions
 
+Updated with v1.0.
+
 Table definitions is a JSON file used by HOTMapper to set the table's primary key(s) and foreign key(s). It's also used
 to fill the data of an auxiliary that stores information about the table's source. This source table is
 automatically created when you make your first table using HOTMapper.
