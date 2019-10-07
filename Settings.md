@@ -1,5 +1,7 @@
 # HOTMapper Settings
 
+Updated with v1.0.
+
 This page contains information about HOTMapper Settings.
 
 ## Summary
