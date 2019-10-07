@@ -1,5 +1,7 @@
 # Mapping Protocols
 
+Updated with v1.0.
+
 Mapping Protocols is a csv file used to map the columns of a data csv to a database. On it you can choose a name for the
 column, it's type and do a direct mapping of a column in the data csv or execute CASEs and basic SQL functions.
 
