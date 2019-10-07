@@ -1,5 +1,7 @@
-# HOTMapper Tutorial #WIP
+# HOTMapper Tutorial
 Here you'll learn how to set your environment, create your table, and insert data into it.
+
+Updated with v1.0.
 
 ## Summary
 * [1. Setting your environment](#1-setting-your-environment)
