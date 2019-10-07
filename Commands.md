@@ -1,4 +1,7 @@
 # HOTMapper Commands
+
+Updated with v1.0.
+
 This page contains information about all HOTMapper commands.
 
 ## Summary
