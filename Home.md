@@ -1,9 +1,9 @@
 ## Welcome to the HOTMapper wiki page.
-Here you can find details on how to use the HOTMapper to get data from files csv and put it into a database, you can also do various transformations that you may need in your project.
+Here you can find details on how to use the HOTMapper to get data from CSV files and put it into a database, you can also do various transformations that you may need in your project.
 
-Currently this tool only support linux and MonetDB but we're looking into expanding it soon.
+Currently this tool only support `linux` and `MonetDB` but we're looking into expanding it soon.
 
-If you wanna know why we choose MonetDB click [here.](../MonetDB)
+If you want to know why we choose MonetDB click [here.](../MonetDB)
 
 ## Index
 * [Tutorial](../Tutorial)
