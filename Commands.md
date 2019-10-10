@@ -4,7 +4,7 @@ Updated with v1.0.
 
 This page contains information about all HOTMapper commands.
 
-:warning: **Be sure that you activated the virtual environment and installed all dependencies before using this commands** :warning:
+:warning: **Be sure that you activated the virtual environment and [installed all dependencies](../Installing) before using this commands** :warning:
 
 ## Summary
 * [Basic Format](#basic-format)
