@@ -6,7 +6,7 @@ Currently this tool only support `linux` and `MonetDB` but we're looking into ex
 If you want to know why we choose MonetDB click [here.](../MonetDB)
 
 ## Index
-* [Tutorial](https://github.com/C3SL/hotmapper/wiki/Tutorial)
+* [Tutorial](../Tutorial)
 * [Installing HOTMapper and dependencies](../Installing)
 * [Settings](../Settings)
 * [Table Definitions](../Table-Definitions)
