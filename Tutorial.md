@@ -66,7 +66,7 @@ should already be correct and the folders already exist.
     MAPPING_PROTOCOLS_FOLDER = 'mapping_protocols'
     TABLE_DEFINITIONS_FOLDER = 'table_definitions'
 
-If you want to learn more about all settings of HOTMapper, head to our [Settings page in the wiki](../Settings)
+If you want to learn more about all settings of HOTMapper, head to our [Settings page in the wiki](../wiki/Settings)
 
 ## 3. Creating your table definition
 The HOTMapper tool uses two files to create a table, a JSON inside the table_definitions folder and a CSV present on the
@@ -97,7 +97,7 @@ Let's create a JSON for a table_test:
 }
 ~~~
 
-If you want to learn more about Table Definitions, click [here.](../Table-Definitions)
+If you want to learn more about Table Definitions, click [here.](../wiki/Table-Definitions)
 
 ## 4. Creating your mapping protocol
 The map protocol file is used to store the information about the table columns and to make the link between the data
@@ -144,7 +144,7 @@ column (2016) if a "~" (without quotes).
     ![hmp2](uploads/b7a4d36d4ed6b7e757a835f56b4423c7/hmp2.png)
 
 
-If you want to learn more about the Mapping Protocol, click [here.](../Mapping-Protocols)
+If you want to learn more about the Mapping Protocol, click [here.](../wiki/Mapping-Protocols)
     
 ## 5. Creating the table in the database
 
